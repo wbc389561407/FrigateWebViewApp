@@ -63,8 +63,7 @@ public class WebViewActivity extends AppCompatActivity {
     private ValueCallback<Uri> fileUploadCallback;
     private ValueCallback<Uri[]> fileUploadCallbackLollipop;
 
-    // Track auto-login attempts to avoid infinite loops
-    private boolean autoLoginAttempted = false;
+    // Track auto-login attempts to avoid infinite loops on same page
     private int autoLoginRetryCount = 0;
     private static final int MAX_AUTO_LOGIN_RETRIES = 3;
 
@@ -417,8 +416,8 @@ public class WebViewActivity extends AppCompatActivity {
         String escPass = savedPassword.replace("\\", "\\\\").replace("'", "\\'").replace("\n", "\\n").replace("\r", "");
 
         boolean hasCredentials = !savedUsername.isEmpty() && !savedPassword.isEmpty();
-        // Only auto-login on first connection, NOT on subsequent page loads (e.g. after logout)
-        boolean shouldAutoLogin = hasCredentials && !autoLoginAttempted;
+        // Auto-login whenever login form is detected (handles cookie expiry → re-login)
+        boolean shouldAutoLogin = hasCredentials;
 
         // Build the JavaScript. Uses setInterval polling (500ms, up to 60 attempts = 30s)
         // plus MutationObserver for immediate detection of SPA-rendered forms.
@@ -605,10 +604,6 @@ public class WebViewActivity extends AppCompatActivity {
         "})();";
 
         view.evaluateJavascript(js, null);
-
-        if (shouldAutoLogin) {
-            autoLoginAttempted = true;
-        }
     }
 
     /**
