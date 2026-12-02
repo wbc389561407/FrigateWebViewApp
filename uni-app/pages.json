@@ -1,0 +1,35 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "Frigate",
+        "navigationStyle": "custom",
+        "backgroundColor": "#0F172A",
+        "backgroundColorTop": "#0F172A",
+        "backgroundColorBottom": "#0F172A"
+      }
+    },
+    {
+      "path": "pages/webview/webview",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom",
+        "backgroundColor": "#000000",
+        "app-plus": {
+          "bounce": "none",
+          "titleNView": false
+        }
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "Frigate",
+    "navigationBarBackgroundColor": "#0F172A",
+    "backgroundColor": "#0F172A",
+    "app-plus": {
+      "background": "#0F172A"
+    }
+  }
+}

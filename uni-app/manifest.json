@@ -1,0 +1,75 @@
+{
+  "name": "Frigate",
+  "appid": "__UNI__FRIGATE",
+  "description": "Frigate 监控服务器 WebView 客户端",
+  "versionName": "1.4.5",
+  "versionCode": "11",
+  "uni-app": {
+    "compilerVersion": "3.99"
+  },
+  "app-plus": {
+    "usingComponents": true,
+    "nvueStyleCompiler": "uni-app",
+    "distribute": {
+      "android": {
+        "minSdkVersion": 24,
+        "targetSdkVersion": 34,
+        "permissions": [
+          "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_COARSE_LOCATION\"/>",
+          "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+          "<uses-permission android:name=\"android.permission.RECORD_AUDIO\"/>",
+          "<uses-permission android:name=\"android.permission.MODIFY_AUDIO_SETTINGS\"/>",
+          "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+          "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>"
+        ],
+        "usesCleartextTraffic": true,
+        "networkSecurityConfig": true
+      },
+      "ios": {
+        "dSYMs": false,
+        "idfa": false,
+        "privacyDescription": {
+          "NSCameraUsageDescription": "用于网页中的摄像头访问",
+          "NSMicrophoneUsageDescription": "用于网页中的麦克风访问",
+          "NSPhotoLibraryUsageDescription": "用于网页中的图片选择",
+          "NSLocationWhenInUseUsageDescription": "用于网页中的定位功能"
+        },
+        "urlschemewhitelist": "",
+        "UIBackgroundModes": []
+      },
+      "sdkConfigs": {
+        "ad": {}
+      },
+      "icons": {
+        "android": {
+          "hdpi": "static/logo.png",
+          "xhdpi": "static/logo.png",
+          "xxhdpi": "static/logo.png",
+          "xxxhdpi": "static/logo.png"
+        },
+        "ios": {
+          "appstore": "static/logo.png"
+        }
+      },
+      "splashscreen": {
+        "useOriginalMsgbox": true
+      }
+    },
+    "nativePlugins": [
+      {
+        "name": "FrigateSSLPlugin",
+        "type": "module",
+        "description": "自签名 SSL 证书信任插件"
+      }
+    ]
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": { "urlCheck": false },
+    "usingComponents": true
+  },
+  "vueVersion": "3"
+}

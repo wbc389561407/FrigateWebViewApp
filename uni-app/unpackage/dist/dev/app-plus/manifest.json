@@ -1,0 +1,131 @@
+{
+  "@platforms": [
+    "android",
+    "iPhone",
+    "iPad"
+  ],
+  "id": "__UNI__FRIGATE",
+  "name": "Frigate",
+  "version": {
+    "name": "1.4.5",
+    "code": "11"
+  },
+  "description": "Frigate 监控服务器 WebView 客户端",
+  "developer": {
+    "name": "",
+    "email": "",
+    "url": ""
+  },
+  "permissions": {
+    "UniNView": {
+      "description": "UniNView原生渲染"
+    }
+  },
+  "plus": {
+    "useragent": {
+      "value": "uni-app",
+      "concatenate": true
+    },
+    "splashscreen": {
+      "target": "id:1",
+      "autoclose": true,
+      "waiting": true,
+      "delay": 0
+    },
+    "popGesture": "close",
+    "launchwebview": {
+      "render": "always",
+      "id": "1",
+      "kernel": "WKWebview"
+    },
+    "usingComponents": true,
+    "nvueStyleCompiler": "uni-app",
+    "distribute": {
+      "icons": {
+        "android": {
+          "hdpi": "static/logo.png",
+          "xhdpi": "static/logo.png",
+          "xxhdpi": "static/logo.png",
+          "xxxhdpi": "static/logo.png"
+        },
+        "ios": {
+          "appstore": "static/logo.png"
+        }
+      },
+      "splashscreen": {
+        "useOriginalMsgbox": true
+      },
+      "google": {
+        "minSdkVersion": 24,
+        "targetSdkVersion": 34,
+        "permissions": [
+          "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_COARSE_LOCATION\"/>",
+          "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+          "<uses-permission android:name=\"android.permission.RECORD_AUDIO\"/>",
+          "<uses-permission android:name=\"android.permission.MODIFY_AUDIO_SETTINGS\"/>",
+          "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+          "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>"
+        ],
+        "usesCleartextTraffic": true,
+        "networkSecurityConfig": true
+      },
+      "apple": {
+        "dSYMs": false,
+        "idfa": false,
+        "privacyDescription": {
+          "NSCameraUsageDescription": "用于网页中的摄像头访问",
+          "NSMicrophoneUsageDescription": "用于网页中的麦克风访问",
+          "NSPhotoLibraryUsageDescription": "用于网页中的图片选择",
+          "NSLocationWhenInUseUsageDescription": "用于网页中的定位功能"
+        },
+        "urlschemewhitelist": "",
+        "UIBackgroundModes": []
+      },
+      "plugins": {
+        "ad": {},
+        "audio": {
+          "mp3": {
+            "description": "Android平台录音支持MP3格式文件"
+          }
+        }
+      }
+    },
+    "nativePlugins": [
+      {
+        "name": "FrigateSSLPlugin",
+        "type": "module",
+        "description": "自签名 SSL 证书信任插件"
+      }
+    ],
+    "statusbar": {
+      "immersed": "supportedDevice",
+      "style": "light",
+      "background": "#0F172A"
+    },
+    "allowsInlineMediaPlayback": true,
+    "uni-app": {
+      "control": "uni-v3",
+      "vueVersion": "3",
+      "compilerVersion": "5.38",
+      "nvueCompiler": "uni-app",
+      "renderer": "auto",
+      "nvue": {
+        "flex-direction": "column"
+      },
+      "nvueLaunchMode": "normal",
+      "webView": {
+        "minUserAgentVersion": "49.0"
+      }
+    }
+  },
+  "app-harmony": {
+    "useragent": {
+      "value": "uni-app",
+      "concatenate": true
+    }
+  },
+  "launch_path": "__uniappview.html"
+}

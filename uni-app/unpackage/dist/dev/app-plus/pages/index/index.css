@@ -1,0 +1,62 @@
+.container[data-v-1cf27b2a] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem 1rem;
+  min-height: 100vh;
+  background-color: #0F172A;
+}
+.title[data-v-1cf27b2a] {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin-top: 2.5rem;
+  margin-bottom: 0.25rem;
+}
+.version[data-v-1cf27b2a] {
+  font-size: 0.8125rem;
+  color: #888888;
+  margin-bottom: 2.5rem;
+}
+.url-label[data-v-1cf27b2a] {
+  font-size: 1rem;
+  color: #FFFFFF;
+  align-self: flex-start;
+  margin-bottom: 0.5rem;
+}
+.url-input[data-v-1cf27b2a] {
+  width: 100%;
+  height: 2.5rem;
+  font-size: 1rem;
+  color: #FFFFFF;
+  background-color: #1E293B;
+  border-radius: 0.25rem;
+  padding: 0 0.625rem;
+  box-sizing: border-box;
+}
+.connect-btn[data-v-1cf27b2a] {
+  width: 100%;
+  height: 2.75rem;
+  margin-top: 1rem;
+  font-size: 1.125rem;
+  color: #FFFFFF;
+  background-color: #3B82F6;
+  border-radius: 0.25rem;
+  border: none;
+}
+.bottom[data-v-1cf27b2a] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2.5rem;
+}
+.update-indicator[data-v-1cf27b2a] {
+  font-size: 0.875rem;
+  color: #1976D2;
+  margin-bottom: 0.75rem;
+}
+.github-link[data-v-1cf27b2a] {
+  font-size: 0.8125rem;
+  color: #666666;
+  text-decoration: underline;
+}

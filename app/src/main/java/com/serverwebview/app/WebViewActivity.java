@@ -230,8 +230,8 @@ public class WebViewActivity extends AppCompatActivity {
 
             @Override
             public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
-                // Only show error dialog for main frame failures (not sub-resources)
-                if (request.isForMainFrame()) {
+                // Only show error dialog for main frame failures, and only if page hasn't loaded yet
+                if (request.isForMainFrame() && !pageLoaded) {
                     showErrorDialog();
                 }
             }
@@ -239,8 +239,10 @@ public class WebViewActivity extends AppCompatActivity {
             @Override
             @SuppressWarnings("deprecation")
             public void onReceivedError(WebView view, int errorCode, String description, String failingUrl) {
-                // Legacy callback for older APIs — main frame errors only
-                showErrorDialog();
+                // Legacy callback for older APIs — only show error for main frame URL, and only if page hasn't loaded yet
+                if (failingUrl != null && failingUrl.equals(currentUrl) && !pageLoaded) {
+                    showErrorDialog();
+                }
             }
 
             @Override
